@@ -1,3 +1,3 @@
 # UML Klassendiagramm
 
-![UML Klassendiagramm]('uml.png')
+![UML Klassendiagramm](https://raw.githubusercontent.com/wiki/derRest/derRest/uml.png)
